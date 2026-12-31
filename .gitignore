@@ -1,0 +1,20 @@
+# Course PDFs (38 MB): the websites do not use them
+/BigData Analysis/*.pdf
+
+# Build sources: the websites run without them
+/BigData Analysis/website/source/
+
+# KAUST_IntroAI_2026 has its own .gitignore
+
+__pycache__/
+.env
+.env.*
+.vscode/
+.idea/
+/.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak

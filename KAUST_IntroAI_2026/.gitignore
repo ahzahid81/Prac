@@ -1,0 +1,33 @@
+# Official KAUST course repo (33 MB, has its own .git).
+# The published page loads these files from the CDN instead.
+# To restore: git clone https://github.com/KAUST-Academy/2026_Introduction_To_AI.git
+/2026_Introduction_To_AI/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Editor / OS / tools
+.vscode/
+.idea/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*~
+
+# Sources used by build.py to generate index.html; the page runs without them.
+# Local only: remove this line to back them up on GitHub.
+/content_bn/
